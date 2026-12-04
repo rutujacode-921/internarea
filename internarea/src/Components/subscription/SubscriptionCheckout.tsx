@@ -39,7 +39,14 @@ export default function SubscriptionCheckout({
   const [transaction, setTransaction] = useState<Transaction | null>(null);
   const [mockOrder, setMockOrder] = useState<{ transactionId: string; orderId: string } | null>(null);
   const mounted = useRef(true);
-  useEffect(() => () => void (mounted.current = false), []);
+  // Set on every mount: React Strict Mode (development) mounts, unmounts and
+  // mounts again, and a stale `false` would make every response be ignored.
+  useEffect(() => {
+    mounted.current = true;
+    return () => {
+      mounted.current = false;
+    };
+  }, []);
 
   const finish = useCallback(
     (tx: Transaction) => {
