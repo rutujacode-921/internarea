@@ -5,12 +5,13 @@ import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider } from "firebase/auth";
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyDbYTYs_oSK2rvtzHxBCPFrqdXM-l7MokQ",
-  authDomain: "internshala-9e300.firebaseapp.com",
-  projectId: "internshala-9e300",
-  storageBucket: "internshala-9e300.firebasestorage.app",
-  messagingSenderId: "304425115290",
-  appId: "1:304425115290:web:1b0653f1acd4192b848923",
+  apiKey: "AIzaSyBdl615KnwbGa4JIXl0X4KrOBpnHfltC2c",
+  authDomain: "internshala-9e300-8b2e8.firebaseapp.com",
+  projectId: "internshala-9e300-8b2e8",
+  storageBucket: "internshala-9e300-8b2e8.firebasestorage.app",
+  messagingSenderId: "40179803160",
+  appId: "1:40179803160:web:c441768964860a6eafcf6d",
+  measurementId: "G-GLFLQ3BTPC",
 };
 
 // Initialize Firebase
